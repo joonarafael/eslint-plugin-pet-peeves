@@ -5,6 +5,7 @@ import noInternalReExports from "./rules/no-internal-re-exports.js";
 import noInterpolatedTailwindClass from "./rules/no-interpolated-tailwind-class.js";
 import noOrphanTailwindGroupPeer from "./rules/no-orphan-tailwind-group-peer.js";
 import noUnnamedTailwindGroupPeer from "./rules/no-unnamed-tailwind-group-peer.js";
+import noZodDefault from "./rules/no-zod-default.js";
 import paddingBetweenLargeJsxElements from "./rules/padding-between-large-jsx-elements.js";
 
 export const rules = {
@@ -15,6 +16,7 @@ export const rules = {
   "no-interpolated-tailwind-class": noInterpolatedTailwindClass,
   "no-orphan-tailwind-group-peer": noOrphanTailwindGroupPeer,
   "no-unnamed-tailwind-group-peer": noUnnamedTailwindGroupPeer,
+  "no-zod-default": noZodDefault,
   "padding-between-large-jsx-elements": paddingBetweenLargeJsxElements,
 };
 
