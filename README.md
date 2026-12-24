@@ -52,6 +52,7 @@ export default [
         "error",
         { kinds: ["group", "peer"] },
       ],
+      "pet-peeves/no-zod-default": "error",
       "pet-peeves/padding-between-large-jsx-elements": [
         "error",
         { minLines: 8 },
@@ -84,6 +85,7 @@ Oxlint can load this package as a [JS plugin](https://oxc.rs/docs/guide/usage/li
       "error",
       { "kinds": ["group", "peer"] }
     ],
+    "pet-peeves/no-zod-default": "error",
     "pet-peeves/padding-between-large-jsx-elements": [
       "error",
       { "minLines": 8 }
@@ -113,6 +115,7 @@ export default defineConfig({
       "error",
       { kinds: ["group", "peer"] },
     ],
+    "pet-peeves/no-zod-default": "error",
     "pet-peeves/padding-between-large-jsx-elements": ["error", { minLines: 8 }],
   },
 });
@@ -127,6 +130,7 @@ export default defineConfig({
 - [`no-interpolated-tailwind-class`](docs/rules/no-interpolated-tailwind-class.md) — interpolated template strings in Tailwind class names
 - [`no-orphan-tailwind-group-peer`](docs/rules/no-orphan-tailwind-group-peer.md) — Tailwind `group-*` / `peer-*` variants without a matching marker in the JSX tree
 - [`no-unnamed-tailwind-group-peer`](docs/rules/no-unnamed-tailwind-group-peer.md) — require named Tailwind `group` / `peer` markers and variants
+- [`no-zod-default`](docs/rules/no-zod-default.md) — Zod schema fallbacks such as `.default()`, `.prefault()`, and `.catch()`
 - [`padding-between-large-jsx-elements`](docs/rules/padding-between-large-jsx-elements.md) — adjacent large JSX elements with no blank line (autofix)
 
 Options, examples, and when _not_ to use a rule live in each doc.
